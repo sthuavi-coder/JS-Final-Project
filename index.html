@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Final Project</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="index.js" defer></script>
+    <script
+      src="https://kit.fontawesome.com/d50dad6450.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <nav>
+      <div class="nav__container">
+        <div class="nav__img--wrapper">
+          <div class="nav__img">
+            <img
+              class="nav__title--img"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz3ZkIl1N26nyDHfLH_OZrLQo9kyEjS2ycSA&s"
+              alt="Movie Reel Icon"
+            />
+          </div>
+          <div class="nav__img--title">JS Final Project</div>
+        </div>
+        <div class="nav__bar">
+          <ul class="nav__bar--list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Search</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <div class="search__container">
+        <div class="search__details">
+          <div class="search__title">
+            <h1>Movie Search</h1>
+            <p class="search__description">
+              Discover your next favorite movie! Use our search bar to find the
+              movie you want to watch. Whether you're in the mood for a classic
+              film, a recent blockbuster, or something in between, we've got you
+              covered.
+            </p>
+          </div>
+          <div class="search__bar">
+            <input
+              type="text"
+              placeholder="Movie Title"
+              onchange="onSearchChange(event)"
+            />
+            <button>Search</button>
+          </div>
+        </div>
+
+        <select id="filter" onchange="sortMovies(event)">
+          <option value="" disabled selected>Sort</option>
+          <option value="A to Z">A to Z</option>
+          <option value="Most Recent">Most Recent</option>
+        </select>
+
+        <div class="movie__list">
+          <div class="movie__card--container">
+            <div class="movie__card">
+              <img src="" alt="" />
+              <div class="movie__card--detail">
+                <h3></h3>
+                <p></p>
+                <p></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="search__img--wrapper">
+          <img class="search__img" src="./undraw_home-cinema_jdm1.svg" alt="" />
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer__container">
+        <p class="footer__para">
+          &copy; 2026 JS Final Project. All rights reserved.
+        </p>
+        <ul class="footer__list">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Search</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
